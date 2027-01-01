@@ -4,18 +4,19 @@
 <meta charset="utf-8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ledgerform: Solana activity to Xero, the UK way</title>
-<meta name="description" content="Open-source tool that turns Solana wallet activity into UK capital gains records and draft Xero journals. Free beta for UK bookkeepers from February 2027.">
+<title>Ledgerform: what your Solana trades really made, in pounds</title>
+<meta name="description" content="Ledgerform works out your Solana gains and losses in pounds, using HMRC's rules for individuals. Open source and in testing. For UK traders, and the bookkeepers who help them.">
 <link rel="canonical" href="https://ledgerform.co.uk/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ledgerform">
 <meta property="og:url" content="https://ledgerform.co.uk/">
-<meta property="og:title" content="Ledgerform: Solana activity to Xero, the UK way">
-<meta property="og:description" content="Open-source tool that turns Solana wallet activity into UK capital gains records and draft Xero journals. Free beta for UK bookkeepers from February 2027.">
+<meta property="og:title" content="Ledgerform: what your Solana trades really made, in pounds">
+<meta property="og:description" content="Ledgerform works out your Solana gains and losses in pounds, using HMRC's rules for individuals. Open source and in testing. For UK traders, and the bookkeepers who help them.">
 <meta property="og:image" content="https://ledgerform.co.uk/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@LedgerformUK">
 <style>
 :root{--bg:#f7f6f2;--ink:#17202a;--muted:#5b6470;--line:#dcd8cf;--accent:#1f5f4a;--card:#ffffff}
 *{box-sizing:border-box}
@@ -44,6 +45,8 @@ p{margin:0 0 14px;max-width:720px}
 ol.steps{padding-left:22px;max-width:720px}
 ol.steps li{margin-bottom:10px}
 ol.steps b{color:var(--accent)}
+.grid+p{margin-top:22px}
+main p a{color:var(--accent)}
 .note{font-size:15px;color:var(--muted)}
 .beta{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px}
 .email{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);padding:2px 6px;border-radius:4px}
@@ -57,32 +60,53 @@ footer p{max-width:none}
 <header>
  <div class="wrap">
   <div class="logo"><svg width="30" height="30" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="12" fill="#1f5f4a"/><rect x="15" y="12" width="6" height="32" rx="2" fill="#f7f6f2"/><rect x="15" y="38" width="26" height="6" rx="2" fill="#f7f6f2"/><rect x="26" y="17" width="15" height="3.5" rx="1.75" fill="#f7f6f2" opacity="0.55"/><rect x="26" y="25" width="11" height="3.5" rx="1.75" fill="#f7f6f2" opacity="0.55"/></svg><span class="lw">Ledgerform</span></div>
-  <nav><a href="#how">How it works</a><a href="#why">Why Ledgerform</a><a href="#beta">Beta</a><a href="https://github.com/ledgerform/ledgerform">GitHub</a></nav>
+  <nav><a href="#traders">For traders</a><a href="#bookkeepers">For bookkeepers</a><a href="#how">How it works</a><a href="https://github.com/ledgerform/ledgerform">GitHub</a><a href="https://x.com/LedgerformUK">X</a></nav>
  </div>
 </header>
 
 <main>
 <div class="wrap hero">
- <h1>Solana activity into Xero, with UK capital gains done properly.</h1>
- <p class="lead">Ledgerform reads Solana wallets, values every movement in pounds, applies HMRC's matching rules and posts draft journals to Xero for the bookkeeper to review. Every figure traces back to a transaction on the chain.</p>
+ <h1>What did your Solana trades really make?</h1>
+ <p class="lead">Ledgerform reads your public wallet address and works out your gains and losses in pounds, using HMRC's rules for individuals. You can see how every figure was reached.</p>
  <div class="btns">
-  <a class="btn primary" href="#beta">Join the free beta</a>
-  <a class="btn ghost" href="https://github.com/ledgerform/ledgerform">View the code</a>
+  <a class="btn primary" href="#traders">I trade on Solana</a>
+  <a class="btn ghost" href="#bookkeepers">I'm a bookkeeper</a>
  </div>
 </div>
 
-<section id="demo">
+<section id="traders">
  <div class="wrap">
-  <h2>See it run</h2>
-  <p class="note">57 seconds · demo data in the Xero Demo Company (UK) · no sound</p>
-  <video class="demo" controls preload="metadata" playsinline muted src="demo.mp4">Your browser can't play this video. <a href="demo.mp4">Download it</a>.</video>
+  <h2>For traders</h2>
+  <p>After a year of swaps, recurring orders and perps on Jupiter, it's hard to say what you really made, or what you need to tell HMRC. Ledgerform is being built to answer that.</p>
+  <div class="grid">
+   <div class="card"><h3>Your gain or loss</h3><p>Worked out with HMRC's same-day, 30-day and pooling rules, for each tax year.</p></div>
+   <div class="card"><h3>What you were charged</h3><p>Coming next: the fees you paid, and where a cheaper route would have saved you money.</p></div>
+   <div class="card"><h3>Only your public address</h3><p>It never asks for a recovery phrase or private key, and it can't move your coins.</p></div>
+  </div>
+  <p><b>Where it's up to.</b> A simple web version, where you paste your address and see your results, is being built now. Follow <a href="https://x.com/LedgerformUK">@LedgerformUK</a> on X to hear when it opens.</p>
+  <p class="note">For UK individuals, not companies. Solana wallets only for now. Still in testing, so please don't use the figures on a tax return. Not tax advice.</p>
  </div>
 </section>
 
-<section id="problem">
+<section id="bookkeepers">
  <div class="wrap">
-  <h2>The problem</h2>
-  <p>Clients who use Solana DeFi leave their bookkeepers a mess. Perps positions, limit orders and recurring orders move funds through escrow and request accounts, and general crypto tools often count parked funds as disposals or miss them altogether. The result is hours of manual rebuilding at year end and figures nobody can fully stand behind.</p>
+  <h2>For bookkeepers and accountants</h2>
+  <p>Clients who use Solana DeFi can leave you a mess. Perps, limit orders and recurring orders move funds through escrow and request accounts, and general crypto tools often count parked funds as sales or miss them altogether.</p>
+  <p>Ledgerform turns that activity into capital gains records and one draft journal per event in Xero, for you to review and post.</p>
+  <div class="beta" id="beta">
+   <h3 style="margin:0 0 10px;font-size:20px">Free beta for UK practices</h3>
+   <p>From February 2027 we are working with a small number of UK practices whose clients hold Solana as individuals. The beta is free. We set it up with you on one or two clients and use your feedback to shape what comes next.</p>
+   <p>To take part, email <span class="email">john@jonadamlabs.co.uk</span> with your practice name and a line on your crypto clients.</p>
+   <p class="note">Ledgerform produces records for review, not tax advice. Treatment of perps and network fees will be reviewed by a UK tax adviser during the beta.</p>
+  </div>
+ </div>
+</section>
+
+<section id="demo">
+ <div class="wrap">
+  <h2>See the Xero side run</h2>
+  <p class="note">57 seconds · demo data in the Xero Demo Company (UK) · no sound</p>
+  <video class="demo" controls preload="metadata" playsinline muted src="demo.mp4">Your browser can't play this video. <a href="demo.mp4">Download it</a>.</video>
  </div>
 </section>
 
@@ -112,23 +136,13 @@ footer p{max-width:none}
  </div>
 </section>
 
-<section id="beta">
- <div class="wrap">
-  <div class="beta">
-   <h2>Free beta for UK bookkeepers and accountants</h2>
-   <p>From February 2027 we are working with a small number of UK practices whose clients hold Solana or use DeFi. The beta is free. We set it up with you on one or two clients and use your feedback to shape what comes next.</p>
-   <p>To take part, email <span class="email">john@jonadamlabs.co.uk</span> with your practice name and a line on your crypto clients.</p>
-   <p class="note">Ledgerform produces records for review, not tax advice. Treatment of perps and network fees will be reviewed by a UK tax adviser during the beta.</p>
-  </div>
- </div>
-</section>
 </main>
 
 <footer>
  <div class="wrap">
   <p>Ledgerform is a trading name of JonAdamLabs Ltd, a company registered in England and Wales, company number 17643901.</p>
   <p>Registered office: 215 Straight Road, Romford, England, RM3 7JJ</p>
-  <p>&copy; 2026 JonAdamLabs Ltd. Xero is a trademark of Xero Limited. Ledgerform is not affiliated with or endorsed by Xero or the Solana Foundation.</p>
+  <p>&copy; 2027 JonAdamLabs Ltd. Xero is a trademark of Xero Limited. Ledgerform is not affiliated with or endorsed by Xero or the Solana Foundation.</p>
  </div>
 </footer>
 </body>
